@@ -1,0 +1,33 @@
+<!-- <!DOCTYPE html>
+<html>
+
+<body>
+  <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+  <script>
+    const socket = io('http://localhost:3000');
+
+    socket.on('connect', () => {
+      console.log('Connected:', socket.id);
+
+      // Join room
+      socket.emit('join-room', { roomId: 4 });
+
+      // Send message
+      socket.emit('message-send', {
+        roomId: 4,
+        content: 'Hello from socket!',
+        userId: 7 // Your user ID
+      });
+    });
+
+    socket.on('message-received', (data) => {
+      console.log('Received:', data.message);
+    });
+
+    socket.on('message-sent-ack', (data) => {
+      console.log('Sent:', data.message);
+    });
+  </script>
+</body>
+
+</html> -->
